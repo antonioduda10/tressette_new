@@ -1,0 +1,9 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements.
+- [x] Scaffold the Project.
+- [x] Customize the Project.
+- [x] Install Required Extensions (nenhuma necessária pelo setup).
+- [x] Compile the Project (npm run lint).
+- [x] Create and Run Task (não necessário; npm scripts cobrem build/dev).
+- [x] Launch the Project (npm run dev).
+- [x] Ensure Documentation is Complete (README atualizado e comentários removidos).

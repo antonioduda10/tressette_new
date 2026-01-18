@@ -1,0 +1,27 @@
+{
+  "name": "tressette_new",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node ./scripts/dev-webpack.js",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "nanoid": "^5.1.6",
+    "next": "15.1.6",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^9.39.2",
+    "eslint-config-next": "^15.1.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
